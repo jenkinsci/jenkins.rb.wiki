@@ -1,4 +1,3 @@
-
 ## Thursday, March 31st 2011
 
 ### Accomplishments
