@@ -1,1 +1,1 @@
-Welcome to the hudson.rb wiki!
+Welcome to the jenkins.rb wiki!
