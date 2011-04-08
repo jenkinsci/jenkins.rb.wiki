@@ -1,3 +1,18 @@
+## Thursday, April 7th 2011
+
+Charles,  Michael, Bob, Ivan and Daniël in attendance.
+
+### Accomplishments
+
+* Explained basic concepts and vision for how authoring plugins should work.
+* Discussed possible strategies for automatically generating the ruby proxies.
+* As the guinea pig, got Michael Neale up and running with his custom build of stapler, custom build of jenkins and the ruby plugin loaded. Yay!
+
+## Challenges / Next Steps
+
+* @michaelneale to jot down notes on how to get started building the plugin.
+* @cowboyd to archive the jenkins.rb history so that it doesn't take forever to clone from github.
+
 ## Thursday, March 31st 2011
 
 ### Accomplishments
