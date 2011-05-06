@@ -1,3 +1,22 @@
+## Thursday, May 5th 2011
+
+In attendance: Charles
+
+### Accomplishments
+
+* Started building the ruby model library.
+* hook into attr_reader to collect which properties
+
+## Challenges / Next Steps
+
+#### @cowboyd
+
+* how to query/set which properties there are in a model from Java
+* store properties more efficiently
+* reloading
+
+## Thursday, March 31st 2011
+
 ## Thursday, April 7th 2011
 
 Charles,  Michael, Bob, Ivan and Daniël in attendance.
