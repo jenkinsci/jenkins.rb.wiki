@@ -10,6 +10,7 @@ In attendance: Charles
 ## Challenges / Next Steps
 
 @cowboyd
+
 * how to query/set which properties there are in a model from Java
 * store properties more efficiently
 * reloading
