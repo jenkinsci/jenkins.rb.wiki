@@ -6,7 +6,7 @@ run it inside a test Jenkins server, as well as understand how the
 different pieces of your plugin work together by creating a naïve
 plugin to build gems.
 
-### Setting up you're environment
+### Setting up your environment
 
 #### JRuby 1.6+
 
