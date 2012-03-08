@@ -115,4 +115,18 @@ pattern established by Rubygems back in the eighties.
 To implement our gem builder we'll again use the `jpi` command to
 generate the boilerplate for us.
 
+### Running a server and seeing your work
+
+At any point during the development, you can run yoru work in progress inside Jenkins to inspect how/if it works. To do this, use the `jpi server` command, which starts Jenkins from your console. When Jenkins is ready, access http://localhost:8080/ with a browser.
+
+Jenkins run in this mode has a few additional functionalities enabled for interactive development, such as an ability to reload all the source files. Views are also reloaded automatically as you change them, so this is a handy mode to interactively write views with trial-and-error.
+
+### Packaging a plugin binary
+
+When you are happy with your changes, package the plugin into a .jpi file so that it can be deployed into your (and others') production Jenkins instances. Use the `jpi build` command to do this, which generates `pkg/*.jpi`.
+
+### Sharing your plugin with the community
+
+Since you come up with an useful plugin, please consider sharing that with the community. This enables others to benefit from your work, and you benefit from more eyeballs and commits that they make. See [The Jenkins community Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Hosting+Plugins) for how to request a hosting, then use the `jpi release` command to upload your plugin into the Jenkins community update center.
+
 [1]: http://updates.jenkins-ci.org
