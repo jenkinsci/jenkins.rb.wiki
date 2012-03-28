@@ -72,9 +72,9 @@ and loaded into your JRuby environment. We start out with just a single
 dependency which is the Jenkins Ruby API.
 
 This library contains all the Ruby code that interfaces with the Jenkins
-Java runtime. It's class and modules in this library that you'll be
-extending and including in order o write your Ruby plugin. Things like
-`Build` and `Publisher` and other players in the dance.
+Java runtime. You will be extending and including classes and modules from
+this library in order to write your Ruby plugin. Things like
+`Build` and `Publisher` and other players participate in this dance.
 
 The second file is `gembuilder.pluginspec` and it contains metadata
 about the plugin required to use it and share it:
@@ -85,7 +85,7 @@ about the plugin required to use it and share it:
       plugin.version = '0.0.1'
       plugin.description = 'enter description here'
 
-      # You should create a wiki-page for your plugin when you publish it, see
+      # You should create a wiki page for your plugin when you publish it, see
       # https://wiki.jenkins-ci.org/display/JENKINS/Hosting+Plugins#HostingPlugins-AddingaWikipage
       # This line makes sure it's listed in your POM.
       plugin.url = 'https://wiki.jenkins-ci.org/display/JENKINS/My+Plugin'
