@@ -96,5 +96,46 @@ That's it! You've got your native `RunListener`
 
 ## Builder describable
 
+Working with Describable extensions is just as easy. Let's make
+a native HelloWorld builder.
+
+> Again, there is a very pleasant Ruby API for Builder, you should
+> always try to see if there is an idiomatic API before you go off
+> using native apis
+
+We'll make it print out "Hello World!" as the implementation of its build step.
+
+    class HelloWorldBuilder < Java.hudson.tasks.Builder
+      include Jenkins::Model::DescribableNative
+
+      def perform(build, launcher, listener)
+        listener.getLogger().println("Hello World!")
+        return true
+      end
+    end
+
+Like the Singleton, we include a module to tell Jenkins that this builder is an 
+extension, but this time we include `Jenkins::Model::DescribableNative` to indicate
+that it is describable. 
+
+Like other describable extension, its views will be stored in views/hello_world_builder.
+
+You can also give it a display name to show whenever it appears in the UI. Just remember that
+this is a class method, not an instance method e.g.
+
+    class HelloWorldBuilder < Java.hudson.tasks.Builder
+      include Jenkins::Model::DescribableNative
+
+      def self.getDisplayName()
+        "The Fabulous Hello World Builder"
+      end
+
+      def perform(build, launcher, listener)
+        listener.getLogger().println("Hello World!")
+        return true
+      end
+    end
+
+
 [1]:https://github.com/jenkinsci/jenkins/blob/master/core/src/main/java/hudson/model/listeners/RunListener.java
 [2]:https://github.com/cowboyd/jenkins.rb/blob/master/ruby-runtime/lib/jenkins/listeners/run_listener.rb
