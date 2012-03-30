@@ -117,7 +117,7 @@ generate the boilerplate for us.
 
 ### Running a server and seeing your work
 
-At any point during the development, you can run yoru work in progress inside Jenkins to inspect how/if it works. To do this, use the `jpi server` command, which starts Jenkins from your console. When Jenkins is ready, access http://localhost:8080/ with a browser.
+At any point during the development, you can run your work in progress inside Jenkins to inspect how/if it works. To do this, use the `jpi server` command, which starts Jenkins from your console. When Jenkins is ready, access http://localhost:8080/ with a browser.
 
 Jenkins run in this mode has a few additional functionalities enabled for interactive development, such as an ability to reload all the source files. Views are also reloaded automatically as you change them, so this is a handy mode to interactively write views with trial-and-error.
 
