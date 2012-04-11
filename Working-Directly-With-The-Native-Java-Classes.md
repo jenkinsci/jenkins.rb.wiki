@@ -138,4 +138,4 @@ this is a class method, not an instance method e.g.
 
 
 [1]:https://github.com/jenkinsci/jenkins/blob/master/core/src/main/java/hudson/model/listeners/RunListener.java
-[2]:https://github.com/cowboyd/jenkins.rb/blob/master/ruby-runtime/lib/jenkins/listeners/run_listener.rb
+[2]:https://github.com/jenkinsci/jenkins.rb/blob/master/ruby-runtime/lib/jenkins/listeners/run_listener.rb
