@@ -108,7 +108,7 @@ about the plugin required to use it and share it:
     end
 
 If this looks familiar to you, it's because it follows the .gemspec
-pattern established by Rubygems back in the eighties.
+pattern established by Rubygems back in the nineties.
 
 ### Generating a Builder
 
