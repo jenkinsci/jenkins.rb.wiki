@@ -3,7 +3,7 @@
 This is a short tutorial covering the basics of Jenkins Ruby plugin
 development. You will learn how to create a new plugin project, and
 run it inside a test Jenkins server, as well as understand how the
-different pieces of your plugin work together by creating a naïve
+different pieces of your plugin work together by creating a native
 plugin to build gems.
 
 ### Setting up your environment
