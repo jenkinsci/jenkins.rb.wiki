@@ -8,6 +8,7 @@ Below is a list of the current *known* Ruby plugins in the wild:
 * [vagrant-plugin](https://github.com/rtyler/vagrant-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Vagrant+Plugin)
 * [git-notes-plugin](https://github.com/swipely/jenkins-git-notes-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/git-notes+Plugin)
 * [yammer-plugin](https://github.com/jenkinsci/yammer-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Yammer+Plugin)
+* [buddycloud-plugin](https://github.com/lloydwatkin/buddycloud-for-jenkins) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Buddycloud+Plugin)
 
 ## Unreleased
 
