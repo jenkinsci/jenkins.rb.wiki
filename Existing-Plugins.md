@@ -10,6 +10,7 @@ Below is a list of the current *known* Ruby plugins in the wild:
 * [yammer-plugin](https://github.com/jenkinsci/yammer-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Yammer+Plugin)
 * [buddycloud-plugin](https://github.com/lloydwatkin/buddycloud-for-jenkins) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Buddycloud+Plugin)
 * [gitlab-hook-plugin](https://github.com/jenkinsci/gitlab-hook-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin)
+* [rbenv-plugin](https://github.com/hsbt/jenkins-rbenv-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/rbenv+plugin)
 
 ## Unreleased
 
