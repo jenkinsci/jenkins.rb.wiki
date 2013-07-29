@@ -115,7 +115,7 @@ pattern established by Rubygems back in the nineties.
 To implement our gem builder we'll again use the `jpi` command to
 generate the boilerplate for us.
 
-`jpi generate builder my_builder`
+`jpi generate builder pull_request`
 
 ### Running a server and seeing your work
 
