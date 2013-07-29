@@ -115,6 +115,8 @@ pattern established by Rubygems back in the nineties.
 To implement our gem builder we'll again use the `jpi` command to
 generate the boilerplate for us.
 
+`jpi generate builder my_builder`
+
 ### Running a server and seeing your work
 
 At any point during the development, you can run your work in progress inside Jenkins to inspect how/if it works. To do this, use the `jpi server` command, which starts Jenkins from your console. When Jenkins is ready, access http://localhost:8080/ with a browser.
