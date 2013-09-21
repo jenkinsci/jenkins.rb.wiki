@@ -12,6 +12,8 @@ Below is a list of the current *known* Ruby plugins in the wild:
 * [gitlab-hook-plugin](https://github.com/jenkinsci/gitlab-hook-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin)
 * [rbenv-plugin](https://github.com/hsbt/jenkins-rbenv-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/rbenv+plugin)
 * [perl-plugin](https://github.com/melezhik/perl-plugin)
+* [chef-plugin](https://github.com/melezhik/chef-plugin)
+
 
 ## Unreleased
 
