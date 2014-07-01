@@ -13,6 +13,7 @@ Below is a list of the current *known* Ruby plugins in the wild:
 * [rbenv-plugin](https://github.com/hsbt/jenkins-rbenv-plugin) and on the [Jenkins Wiki](https://wiki.jenkins-ci.org/display/JENKINS/rbenv+plugin)
 * [cucumber-plugin](https://github.com/melezhik/cucumber-plugin)
 * [chef-plugin](https://github.com/melezhik/chef-plugin)
+* [jenkins-hipchat-publisher-plugin](https://github.com/sorah/jenkins-hipchat-publisher-plugin)
 
 
 ## Unreleased
