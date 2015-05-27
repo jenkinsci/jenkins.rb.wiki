@@ -56,11 +56,12 @@ Our `jpi` tool can build out the basic structure of this plugin
 for us with the `new` command:
 
     $ jpi new gembuilder
+          create  gembuilder/README.md
           create  gembuilder/Gemfile
           create  gembuilder/gembuilder.pluginspec
 
 As the output shows, it created a directory for our plugin and placed
-two files in there. Let's have a look at the `Gemfile` first:
+3 files in there. Let's have a look at the `Gemfile` first:
 
 
     source :rubygems
