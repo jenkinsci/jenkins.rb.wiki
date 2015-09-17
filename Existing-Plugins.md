@@ -14,7 +14,8 @@ Below is a list of the current *known* Ruby plugins in the wild:
 * [cucumber-plugin](https://github.com/melezhik/cucumber-plugin)
 * [chef-plugin](https://github.com/melezhik/chef-plugin)
 * [jenkins-hipchat-publisher-plugin](https://github.com/sorah/jenkins-hipchat-publisher-plugin)
-
+* [job-database-manager-mysql](http://jbox-web.github.io/job-database-manager-mysql/)
+* [job-database-manager-postgresql](http://jbox-web.github.io/job-database-manager-postgresql/)
 
 ## Unreleased
 
