@@ -16,6 +16,7 @@ Below is a list of the current *known* Ruby plugins in the wild:
 * [jenkins-hipchat-publisher-plugin](https://github.com/sorah/jenkins-hipchat-publisher-plugin)
 * [job-database-manager-mysql](http://jbox-web.github.io/job-database-manager-mysql/)
 * [job-database-manager-postgresql](http://jbox-web.github.io/job-database-manager-postgresql/)
+* [jenkins-peace](http://jbox-web.github.io/jenkins-peace/) (a tool to manage Jenkins war files)
 
 ## Unreleased
 
